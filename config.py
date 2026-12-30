@@ -1,0 +1,12 @@
+
+APP_NAME = "CYBERGUARD"
+VERSION = "1.0.0"
+AUTHOR = "Wexwert"
+
+MAX_HISTORY = 1000
+
+GREEN = "\033[92m"
+RED = "\033[91m"
+CYAN = "\033[96m"
+YELLOW = "\033[93m"
+RESET = "\033[0m"
